@@ -159,6 +159,33 @@ text{{{MONO}}} .s{{{SANS}}}
     p.append("</svg>")
     return "\n".join(p)
 
+def render_stats(repos, langs, commits):
+    e = escape
+    stars = sum(r["stargazers_count"] for r in repos)
+    forks = sum(r.get("forks_count", 0) for r in repos)
+    counters = [("public repos", len(repos), CY), ("stars", stars, AM), ("commits · 30 days", commits, GR), ("forks", forks, RD)]
+    total = sum(langs.values()) or 1
+    palette = [CY, GR, AM, RD, "#a78bfa"]
+    p = [f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 215" width="900" height="215" role="img" aria-label="GitHub stats">
+<defs><style>text{{{MONO}}} .s{{{SANS}}}
+.bar{{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:g 1.2s cubic-bezier(.2,.8,.2,1) forwards}}
+@keyframes g{{to{{transform:scaleX(1)}}}}</style></defs>
+<rect width="900" height="215" rx="16" fill="{BG}" stroke="{LINE}"/>
+<text x="30" y="36" font-size="13" font-weight="700" fill="{TXT}">## activity</text>
+<text x="470" y="36" font-size="13" font-weight="700" fill="{TXT}">## top languages <tspan fill="{DIM}" font-weight="400">(by repo)</tspan></text>''']
+    for i, (lab, val, c) in enumerate(counters):
+        x = 30 + (i % 2) * 200
+        y = 95 + (i // 2) * 72
+        p.append(f'<text x="{x}" y="{y}" class="s" font-size="38" font-weight="800" fill="{c}">{val}</text><text x="{x}" y="{y+20}" font-size="12" fill="{DIM}">{e(lab)}</text>')
+    for k, (lang, n) in enumerate(langs.most_common(5)):
+        y = 68 + k * 28
+        pct = round(100 * n / total)
+        c = palette[k % len(palette)]
+        p.append(f'<text x="470" y="{y}" font-size="12" fill="{TXT}">{e(lang)}</text><text x="860" y="{y}" font-size="12" fill="{DIM}" text-anchor="end">{pct}%</text>')
+        p.append(f'<rect x="470" y="{y+6}" width="390" height="7" rx="3.5" fill="{PANEL}"/><rect class="bar" style="animation-delay:{0.12*k}s" x="470" y="{y+6}" width="{max(6, 390*pct/100):.0f}" height="7" rx="3.5" fill="{c}"/>')
+    p.append("</svg>")
+    return "\n".join(p)
+
 def build_logs(repos, langs, commits, last_push):
     stars = sum(r["stargazers_count"] for r in repos)
     top = ", ".join(l for l, _ in langs.most_common(3))
@@ -182,11 +209,12 @@ def main():
     svg = render(stages, None, build_logs(repos, langs, commits, last_push), passing)
     (ROOT / "assets").mkdir(exist_ok=True)
     (ROOT / "assets" / "hero.svg").write_text(svg, encoding="utf-8")
+    (ROOT / "assets" / "stats.svg").write_text(render_stats(repos, langs, commits), encoding="utf-8")
     # cache-bust GitHub's image proxy so the new SVG shows up quickly
     rd = ROOT / "README.md"
     if rd.exists():
         txt = rd.read_text(encoding="utf-8")
-        new = re.sub(r"\./assets/hero\.svg(\?v=\d+)?", f"./assets/hero.svg?v={int(time.time())}", txt)
+        new = re.sub(r"\./assets/(hero|stats)\.svg(\?v=\d+)?", lambda m: f"./assets/{m.group(1)}.svg?v={int(time.time())}", txt)
         if new != txt:
             rd.write_text(new, encoding="utf-8")
     print("stages:", [(n, s, i) for n, _, s, i in stages], "| repos:", len(repos), "| commits30d:", commits)
