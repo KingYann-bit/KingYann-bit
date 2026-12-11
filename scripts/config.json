@@ -1,0 +1,21 @@
+{
+  "username": "KingYann-bit",
+  "name": "Yannick SILUE",
+  "tagline": "DevSecOps · Cloud · Security Engineering",
+  "subline": "engineering student @ ESTEM Casablanca  ·  secure by design",
+  "command": "./deploy --career devsecops",
+  "learning": ["Docker", "AWS", "GitHub Actions", "web pentest"],
+  "queued": ["Kubernetes", "Terraform", "Ansible", "SIEM"],
+  "learning_stages": ["BUILD", "SCAN", "DEPLOY"],
+  "status_line": "open to internship · Casablanca / remote · summer 2026",
+  "stage_labels": {
+    "CODE": "Python · JS · C++",
+    "BUILD": "Docker",
+    "TEST": "pytest · lint",
+    "SCAN": "SAST · DAST · Vuln",
+    "DEPLOY": "AWS · Azure",
+    "MONITOR": "SIEM · logs"
+  },
+  "security_keywords": ["security", "osint", "pentest", "vuln", "scanner", "nmap", "recon", "usb", "wifi"],
+  "max_repos": 40
+}
