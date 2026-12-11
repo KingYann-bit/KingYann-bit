@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg?v=1797005881" alt="CI pipeline: Yannick SILUE, DevSecOps student" width="100%"/>
+<img src="./assets/hero.svg?v=1797005881" alt="CI pipeline: Yann Mondesir, DevSecOps student" width="100%"/>
 
 [![Portfolio](https://img.shields.io/badge/portfolio-live-22d3ee?style=for-the-badge&labelColor=0d1117)](https://kingyann-bit.github.io/yannick-portfolio.github.io/)
 [![LinkedIn](https://img.shields.io/badge/linkedin-connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://linkedin.com/in/mondesiryannicksilue)
@@ -14,7 +14,7 @@
 ## `~/about`
 
 ```yaml
-name:      Yannick SILUE
+name:      Yann Mondesir
 status:    engineering student, ESTEM Casablanca (cycle ingénieur)
 location:  Casablanca, Maroc
 mission:   join a DevSecOps team: dev + automation + security in a robust CI/CD pipeline
@@ -139,7 +139,7 @@ focus:     [security engineering, cloud infrastructure, CI/CD & IaC, bots & auto
 
 ```json
 {
-  "name": "Yannick SILUE",
+  "name": "Yann Mondesir",
   "role": "Engineering student → DevSecOps",
   "location": "Casablanca, Maroc",
   "available": true,
