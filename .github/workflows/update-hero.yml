@@ -1,9 +1,9 @@
-name: Update pipeline hero
+name: Update pipeline profile
 
 on:
   schedule:
     - cron: "17 3 * * *"        # every day at 03:17 UTC
-  workflow_dispatch:             # manual run button
+  workflow_dispatch:             # manual "Run workflow" button
   push:
     paths:
       - "scripts/**"             # re-run when you edit the script or config
@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: update-hero
+  group: update-profile
   cancel-in-progress: true
 
 jobs:
@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Regenerate hero.svg and stats.svg from real repos
+      - name: Regenerate profile.svg from real repos
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
@@ -32,10 +32,10 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/hero.svg assets/stats.svg README.md
+          git add -A assets README.md
           if git diff --cached --quiet; then
             echo "No changes."
           else
-            git commit -m "chore: refresh pipeline hero [skip ci]"
+            git commit -m "chore: refresh pipeline profile [skip ci]"
             git push
           fi

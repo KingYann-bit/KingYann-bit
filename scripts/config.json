@@ -1,21 +1,233 @@
 {
   "username": "KingYann-bit",
-  "name": "Yann Mondesir",
+  "name": "Yannick SILUE",
   "tagline": "DevSecOps · Cloud · Security Engineering",
   "subline": "engineering student @ ESTEM Casablanca  ·  secure by design",
   "command": "./deploy --career devsecops",
-  "learning": ["Docker", "AWS", "GitHub Actions", "web pentest"],
-  "queued": ["Kubernetes", "Terraform", "Ansible", "SIEM"],
-  "learning_stages": ["BUILD", "SCAN", "DEPLOY"],
+  "learning": [
+    "Docker",
+    "AWS",
+    "GitHub Actions",
+    "web pentest"
+  ],
+  "queued": [
+    "Kubernetes",
+    "Terraform",
+    "Ansible",
+    "SIEM"
+  ],
+  "learning_stages": [
+    "BUILD",
+    "SCAN",
+    "DEPLOY"
+  ],
   "status_line": "open to internship · Casablanca / remote · summer 2026",
   "stage_labels": {
-    "CODE": "Python · JS · C++",
+    "CODE": "Python · JS",
     "BUILD": "Docker",
     "TEST": "pytest · lint",
-    "SCAN": "SAST · DAST · Vuln",
+    "SCAN": "SAST · DAST",
     "DEPLOY": "AWS · Azure",
     "MONITOR": "SIEM · logs"
   },
-  "security_keywords": ["security", "osint", "pentest", "vuln", "scanner", "nmap", "recon", "usb", "wifi"],
-  "max_repos": 40
+  "security_keywords": [
+    "security",
+    "osint",
+    "pentest",
+    "vuln",
+    "scanner",
+    "nmap",
+    "recon",
+    "usb",
+    "wifi"
+  ],
+  "max_repos": 40,
+  "email": "mondesiryannicksilue@gmail.com",
+  "linkedin": "linkedin.com/in/mondesiryannicksilue",
+  "portfolio": "kingyann-bit.github.io/yannick-portfolio.github.io",
+  "cta_title": "Let's ship something together.",
+  "cta_sub": "Summer 2026 internship (1 month) · security / cloud / dev · remote or Casablanca",
+  "projects": [
+    {
+      "repo": "",
+      "branch": "feature/security-scanner",
+      "title": "Security Scanner SaaS",
+      "kind": "security",
+      "status": "shipped",
+      "desc": "SaaS vulnerability scanner: web UI, target analysis, detailed reports and findings tracking (v1 then v2).",
+      "stack": [
+        "Python",
+        "Web",
+        "Reports"
+      ]
+    },
+    {
+      "repo": "",
+      "branch": "feature/fruitrecon-ai",
+      "title": "FruitRecon AI",
+      "kind": "ai",
+      "status": "shipped",
+      "desc": "Webcam fruit recognition with voice nutrition facts via Gemini and face recognition for customers. Project lead.",
+      "stack": [
+        "PyQt6",
+        "OpenCV",
+        "Gemini"
+      ]
+    },
+    {
+      "repo": "",
+      "branch": "feature/mr-holmes",
+      "title": "Mr. Holmes",
+      "kind": "osint",
+      "status": "shipped",
+      "desc": "OSINT investigation tool: collects and correlates public information to map digital footprints.",
+      "stack": [
+        "Python",
+        "OSINT"
+      ]
+    },
+    {
+      "repo": "",
+      "branch": "feature/wbot-baileys",
+      "title": "WBOT Baileys",
+      "kind": "bot",
+      "status": "shipped",
+      "desc": "Modular WhatsApp bot with Claude API, group management, image analysis and temporary mail.",
+      "stack": [
+        "Node.js",
+        "Baileys",
+        "Claude API"
+      ]
+    },
+    {
+      "repo": "",
+      "branch": "feature/olympus-ide",
+      "title": "Olympus IDE",
+      "kind": "tool",
+      "status": "shipped",
+      "desc": "An IDE built from scratch: syntax highlighting, integrated terminal and project management.",
+      "stack": [
+        "Python",
+        "PyQt6"
+      ]
+    }
+  ],
+  "skills": {
+    "Languages": [
+      [
+        "Python",
+        "done"
+      ],
+      [
+        "JavaScript",
+        "done"
+      ],
+      [
+        "Node.js",
+        "done"
+      ],
+      [
+        "C / C++",
+        "done"
+      ],
+      [
+        "Java",
+        "done"
+      ],
+      [
+        "Bash",
+        "run"
+      ],
+      [
+        "Go",
+        "queue"
+      ]
+    ],
+    "Security": [
+      [
+        "OSINT",
+        "done"
+      ],
+      [
+        "Vuln scanning",
+        "done"
+      ],
+      [
+        "Network analysis",
+        "done"
+      ],
+      [
+        "Web pentest",
+        "run"
+      ],
+      [
+        "SAST / DAST",
+        "run"
+      ],
+      [
+        "Red team",
+        "queue"
+      ]
+    ],
+    "DevOps & Cloud": [
+      [
+        "Git",
+        "done"
+      ],
+      [
+        "Linux / VPS",
+        "done"
+      ],
+      [
+        "Docker",
+        "run"
+      ],
+      [
+        "GitHub Actions",
+        "run"
+      ],
+      [
+        "AWS",
+        "run"
+      ],
+      [
+        "Azure",
+        "queue"
+      ],
+      [
+        "Kubernetes",
+        "queue"
+      ],
+      [
+        "Terraform",
+        "queue"
+      ]
+    ],
+    "AI & Tools": [
+      [
+        "Gemini API",
+        "done"
+      ],
+      [
+        "Claude API",
+        "done"
+      ],
+      [
+        "Ollama",
+        "done"
+      ],
+      [
+        "OpenCV",
+        "done"
+      ],
+      [
+        "MediaPipe",
+        "done"
+      ],
+      [
+        "PyQt6",
+        "done"
+      ]
+    ]
+  }
 }
