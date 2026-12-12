@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile.svg" alt="Yannick SILUE · DevSecOps pipeline profile" width="100%"/>
+<img src="./assets/profile.svg?v=1797102126" alt="Yannick SILUE · DevSecOps pipeline profile" width="100%"/>
 
 [![Portfolio](https://img.shields.io/badge/portfolio-live-22d3ee?style=for-the-badge&labelColor=0d1117)](https://kingyann-bit.github.io/yannick-portfolio.github.io/)
 [![LinkedIn](https://img.shields.io/badge/linkedin-connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://linkedin.com/in/mondesiryannicksilue)
