@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-label="Technology capabilities across engineering, security, cloud and AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1522"/><stop offset="1" stop-color="#101827"/></linearGradient>
+    <style>
+      text{font-family:"SFMono-Regular",Consolas,monospace}
+      .panel{opacity:0;animation:enter .65s cubic-bezier(.2,.8,.2,1) forwards}
+      .marker{animation:marker 2.8s ease-in-out infinite}
+      @keyframes enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+      @keyframes marker{50%{opacity:.38}}
+      @media(prefers-reduced-motion:reduce){.panel{opacity:1;animation:none}.marker{animation:none}}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="898" height="318" rx="20" fill="url(#bg)" stroke="#27364b"/>
+  <text x="30" y="39" font-size="11" letter-spacing="2" fill="#67e8f9">TOOLKIT / CAPABILITIES</text>
+  <text x="870" y="39" text-anchor="end" font-size="10" fill="#64748b">TOOLS I BUILD WITH</text>
+  <g class="panel" style="animation-delay:.08s">
+    <rect x="24" y="60" width="420" height="112" rx="14" fill="#111c2c" stroke="#293b52"/>
+    <circle cx="48" cy="86" r="4" fill="#67e8f9" class="marker"/>
+    <text x="62" y="90" font-size="11" letter-spacing="1.2" fill="#a5f3fc">ENGINEERING</text>
+    <text x="44" y="122" font-size="13" fill="#e2e8f0">Python</text><text x="125" y="122" font-size="13" fill="#e2e8f0">JavaScript</text>
+    <text x="235" y="122" font-size="13" fill="#e2e8f0">C / C++</text><text x="318" y="122" font-size="13" fill="#e2e8f0">Java</text>
+    <text x="44" y="150" font-size="11" fill="#94a3b8">APIs · automation · desktop apps</text>
+  </g>
+  <g class="panel" style="animation-delay:.18s">
+    <rect x="456" y="60" width="420" height="112" rx="14" fill="#111c2c" stroke="#293b52"/>
+    <circle cx="480" cy="86" r="4" fill="#5eead4" class="marker" style="animation-delay:.4s"/>
+    <text x="494" y="90" font-size="11" letter-spacing="1.2" fill="#99f6e4">SECURITY &amp; NETWORKS</text>
+    <text x="476" y="122" font-size="13" fill="#e2e8f0">OSINT</text><text x="542" y="122" font-size="13" fill="#e2e8f0">Network analysis</text>
+    <text x="681" y="122" font-size="13" fill="#e2e8f0">Vuln. scanning</text>
+    <text x="476" y="150" font-size="11" fill="#94a3b8">Web security · detection · investigation</text>
+  </g>
+  <g class="panel" style="animation-delay:.28s">
+    <rect x="24" y="188" width="420" height="108" rx="14" fill="#111c2c" stroke="#293b52"/>
+    <circle cx="48" cy="214" r="4" fill="#fbbf24" class="marker" style="animation-delay:.7s"/>
+    <text x="62" y="218" font-size="11" letter-spacing="1.2" fill="#fde68a">CLOUD &amp; AUTOMATION</text>
+    <text x="44" y="250" font-size="13" fill="#e2e8f0">Linux</text><text x="105" y="250" font-size="13" fill="#e2e8f0">Docker</text>
+    <text x="183" y="250" font-size="13" fill="#e2e8f0">GitHub Actions</text><text x="326" y="250" font-size="13" fill="#e2e8f0">AWS</text>
+    <text x="44" y="277" font-size="11" fill="#94a3b8">Git · CI/CD · cloud fundamentals</text>
+  </g>
+  <g class="panel" style="animation-delay:.38s">
+    <rect x="456" y="188" width="420" height="108" rx="14" fill="#111c2c" stroke="#293b52"/>
+    <circle cx="480" cy="214" r="4" fill="#a78bfa" class="marker" style="animation-delay:1s"/>
+    <text x="494" y="218" font-size="11" letter-spacing="1.2" fill="#c4b5fd">AI &amp; COMPUTER VISION</text>
+    <text x="476" y="250" font-size="13" fill="#e2e8f0">Gemini API</text><text x="575" y="250" font-size="13" fill="#e2e8f0">Ollama</text>
+    <text x="648" y="250" font-size="13" fill="#e2e8f0">OpenCV</text><text x="727" y="250" font-size="13" fill="#e2e8f0">MediaPipe</text>
+    <text x="476" y="277" font-size="11" fill="#94a3b8">Vision · local models · voice interfaces</text>
+  </g>
+</svg>

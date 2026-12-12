@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" role="img" aria-label="Yannick SILUE — DevSecOps, cloud and security engineering">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#101827"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#67e8f9"/>
+      <stop offset=".55" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#94a3b8" stroke-opacity=".07"/>
+    </pattern>
+    <style>
+      text{font-family:Inter,"Segoe UI",Arial,sans-serif}
+      .mono{font-family:"SFMono-Regular",Consolas,monospace}
+      .rise{opacity:0;animation:rise .75s cubic-bezier(.2,.8,.2,1) forwards}
+      .glow{animation:glow 3.2s ease-in-out infinite}
+      .orbit{transform-box:fill-box;transform-origin:center;animation:orbit 16s linear infinite}
+      .dash{stroke-dasharray:4 8;animation:dash 2.4s linear infinite}
+      @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+      @keyframes glow{50%{opacity:.5}}
+      @keyframes orbit{to{transform:rotate(360deg)}}
+      @keyframes dash{to{stroke-dashoffset:-24}}
+      @media(prefers-reduced-motion:reduce){.rise{opacity:1;animation:none}.glow,.orbit,.dash{animation:none}}
+    </style>
+  </defs>
+  <rect width="900" height="270" rx="22" fill="url(#bg)" stroke="#27364b"/>
+  <rect width="900" height="270" rx="22" fill="url(#grid)"/>
+  <path d="M1 22Q1 1 22 1H878Q899 1 899 22" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  <g class="rise" style="animation-delay:.08s">
+    <rect x="42" y="34" width="206" height="27" rx="13.5" fill="#122635" stroke="#285267"/>
+    <circle cx="59" cy="47.5" r="4" fill="#5eead4" class="glow"/>
+    <text x="73" y="52" class="mono" font-size="11" letter-spacing="1.1" fill="#a5f3fc">DEVSECOPS / CLOUD</text>
+  </g>
+  <g class="rise" style="animation-delay:.18s">
+    <text x="42" y="124" font-size="48" font-weight="750" letter-spacing="-1.7" fill="#f1f5f9">Yannick <tspan fill="#67e8f9">SILUE</tspan></text>
+    <text x="44" y="157" font-size="17" fill="#cbd5e1">Security-minded engineering. Built with curiosity.</text>
+    <text x="44" y="190" class="mono" font-size="12" letter-spacing=".5" fill="#94a3b8">ESTEM CASABLANCA  <tspan fill="#475569">/</tspan>  SOFTWARE • NETWORKS • SECURITY</text>
+  </g>
+  <g class="rise" style="animation-delay:.32s">
+    <rect x="44" y="213" width="158" height="30" rx="15" fill="#102b28" stroke="#23645a"/>
+    <text x="59" y="232" class="mono" font-size="11" fill="#99f6e4">OPEN TO OPPORTUNITIES</text>
+  </g>
+  <g transform="translate(700 134)">
+    <circle r="91" fill="#0d1725" stroke="#243449"/>
+    <circle r="72" fill="none" stroke="#38506a" stroke-dasharray="2 8" class="orbit"/>
+    <circle r="53" fill="none" stroke="#67e8f9" stroke-opacity=".32" stroke-dasharray="3 7" class="dash"/>
+    <path d="M0-42 34-28V2c0 25-16 42-34 51C-18 44-34 27-34 2v-30z" fill="#11253a" stroke="url(#edge)" stroke-width="2"/>
+    <path d="m-15 2 10 10 21-24" fill="none" stroke="#5eead4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-73" cy="-35" r="5" fill="#67e8f9" class="glow"/>
+    <circle cx="70" cy="40" r="4" fill="#a78bfa" class="glow"/>
+    <circle cx="5" cy="-87" r="3" fill="#5eead4" class="glow"/>
+    <path d="M-104 0h19M85 0h20M0-105v18M0 87v18" stroke="#42536a" stroke-width="1"/>
+  </g>
+  <text x="817" y="237" class="mono" text-anchor="end" font-size="10" letter-spacing="1.4" fill="#64748b">SECURE BY DESIGN</text>
+</svg>

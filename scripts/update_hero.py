@@ -134,19 +134,19 @@ def visual(kind, x, y):
     elif kind == "osint":
         pts = [(x+95, y+44), (x+40, y+22), (x+150, y+24), (x+34, y+68), (x+156, y+66), (x+96, y+76)]
         for px, py in pts[1:]:
-            o.append(f'<line x1="{pts[0][0]}" y1="{pts[0][1]}" x2="{px}" y2="{py}" stroke="{c}" opacity=".5"/>')
+            o.append(f'<line x1="{pts[0][0]}" y1="{pts[0][1]}" x2="{px}" y2="{py}" stroke="{c}" opacity=".5" class="flow"/>')
         o.append(f'<circle cx="{pts[0][0]}" cy="{pts[0][1]}" r="10" fill="{c}"/>')
         for px, py in pts[1:]:
             o.append(f'<circle cx="{px}" cy="{py}" r="6" fill="#0a0e14" stroke="{c}" stroke-width="2"/>')
         o.append(f'<text x="{x+12}" y="{y+90}" font-size="9" fill="{DIM}">footprint map</text>')
     elif kind == "ai":
         o.append(f'<circle cx="{x+95}" cy="{y+46}" r="20" fill="{AM}" opacity=".85"/>')
-        o.append(f'<rect x="{x+62}" y="{y+18}" width="66" height="58" rx="3" fill="none" stroke="{GR}" stroke-width="1.6" stroke-dasharray="5 3"/>')
+        o.append(f'<rect x="{x+62}" y="{y+18}" width="66" height="58" rx="3" fill="none" stroke="{GR}" stroke-width="1.6" stroke-dasharray="5 3" class="scan"/>')
         o.append(f'<rect x="{x+62}" y="{y+7}" width="56" height="11" rx="2" fill="{GR}"/><text x="{x+66}" y="{y+16}" font-size="8" fill="#0a0e14" font-weight="700">apple 0.97</text>')
         o.append(f'<text x="{x+12}" y="{y+90}" font-size="9" fill="{DIM}">live detection</text>')
     elif kind == "bot":
         o.append(f'<rect x="{x+12}" y="{y+12}" width="110" height="24" rx="10" fill="#1f2933"/><text x="{x+22}" y="{y+28}" font-size="9" fill="{TXT}">/analyse image</text>')
-        o.append(f'<rect x="{x+60}" y="{y+42}" width="118" height="24" rx="10" fill="{c}" opacity=".85"/><text x="{x+70}" y="{y+58}" font-size="9" fill="#0a0e14" font-weight="700">claude: done ✔</text>')
+        o.append(f'<rect x="{x+60}" y="{y+42}" width="118" height="24" rx="10" fill="{c}" opacity=".85" class="pulse"/><text x="{x+70}" y="{y+58}" font-size="9" fill="#0a0e14" font-weight="700">claude: done ✔</text>')
         o.append(f'<text x="{x+12}" y="{y+88}" font-size="9" fill="{GR}">● online</text>')
     else:
         for i, segs in enumerate([[(30, CY), (60, VI)], [(20, AM), (80, TXT)], [(50, GR)], [(24, CY), (40, DIM), (50, AM)], [(70, VI)]]):
@@ -237,7 +237,7 @@ def render_profile(stages, repos, langs, commits, passing, logs):
         stack = e(" · ".join(p["stack"])) + e(extra)
         b.append(fade(
             f'<line x1="60" y1="{y+30}" x2="{X0}" y2="{y+30}" stroke="{c}" stroke-width="3"/>' + node(y + 30, 7, c)
-            + f'<rect x="{X0}" y="{y}" width="{XR-X0}" height="132" rx="12" fill="{PANEL}" stroke="{LINE}"/>'
+            + f'<rect x="{X0}" y="{y}" width="{XR-X0}" height="132" rx="12" fill="{PANEL}" stroke="{LINE}" class="card"/>'
             + f'<rect x="{X0+22}" y="{y+14}" width="{pw:.0f}" height="22" rx="11" fill="{c}" fill-opacity=".14" stroke="{c}"/>'
             + f'<text x="{X0+35}" y="{y+29}" font-size="11" font-weight="700" fill="{c}">{e(p["branch"])}</text>'
             + f'<text x="{X0+22}" y="{y+66}" class="s" font-size="22" font-weight="800" fill="{TXT}">{e(p["title"])}</text>'
@@ -281,12 +281,15 @@ def render_profile(stages, repos, langs, commits, passing, logs):
     H = y + 40
 
     css = (f"text{{{MONO}}} .s{{{SANS}}}"
-           ".fade{opacity:0;animation:in .6s ease forwards}"
-           "@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}"
-           ".pulse{animation:pl 1.4s ease-in-out infinite}@keyframes pl{50%{opacity:.35}}"
-           ".spin{transform-box:fill-box;transform-origin:center;animation:sp 1.6s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}"
-           ".flow{stroke-dasharray:6 6;animation:fl 1s linear infinite}@keyframes fl{to{stroke-dashoffset:-12}}"
-           ".cur{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}")
+           ".fade{opacity:0;animation:in .75s cubic-bezier(.22,1,.36,1) both}"
+           "@keyframes in{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}"
+           ".pulse{animation:pl 1.8s ease-in-out infinite}@keyframes pl{50%{opacity:.45}}"
+           ".spin{transform-box:fill-box;transform-origin:center;animation:sp 1.2s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}"
+           ".flow{stroke-dasharray:6 6;animation:fl .65s linear infinite}@keyframes fl{to{stroke-dashoffset:-12}}"
+           ".card{animation:card 4s ease-in-out infinite}@keyframes card{50%{stroke-opacity:.5}}"
+           ".scan{animation:scan 2.4s linear infinite}@keyframes scan{to{stroke-dashoffset:-32}}"
+           ".cur{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}"
+           "@media(prefers-reduced-motion:reduce){.fade{opacity:1;animation:none}.pulse,.spin,.flow,.card,.scan,.cur{animation:none}}")
     top = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{e(CFG["name"])} · DevSecOps pipeline profile">'
            f'<defs><style>{css}</style>'
            '<linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0b0f1d"/></linearGradient>'
