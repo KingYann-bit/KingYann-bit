@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" role="img" aria-label="Device Activity Tracker — network activity, anomaly detection and alerts">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111b2b"/><stop offset="1" stop-color="#0b1220"/></linearGradient>
+    <style>
+      text{font-family:"SFMono-Regular",Consolas,monospace}
+      .link{stroke-dasharray:5 7;animation:link 2s linear infinite}
+      .sweep{transform-box:fill-box;transform-origin:center;animation:sweep 8s linear infinite}
+      .alert{animation:alert 1.8s ease-in-out infinite}
+      .in{opacity:0;animation:in .65s ease-out forwards}
+      @keyframes link{to{stroke-dashoffset:-24}}
+      @keyframes sweep{to{transform:rotate(360deg)}}
+      @keyframes alert{50%{opacity:.3}}
+      @keyframes in{to{opacity:1}}
+      @media(prefers-reduced-motion:reduce){.link,.sweep,.alert,.in{animation:none;opacity:1}}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="598" height="278" rx="20" fill="url(#bg)" stroke="#2b3c55"/>
+  <path d="M24 24h18M24 24v18M576 24h-18M576 24v18" stroke="#67e8f9" stroke-width="2"/>
+  <g class="in">
+    <text x="28" y="54" font-size="11" letter-spacing="1.5" fill="#67e8f9">05 / OBSERVE</text>
+    <text x="28" y="84" font-size="23" font-weight="700" fill="#f1f5f9">Device Activity Tracker</text>
+    <text x="28" y="106" font-size="12" fill="#94a3b8">Network activity, anomaly detection &amp; alerts</text>
+    <rect x="28" y="224" width="82" height="25" rx="12.5" fill="#132a38" stroke="#24546a"/>
+    <text x="47" y="241" font-size="10" fill="#a5f3fc">PYTHON</text>
+  </g>
+  <g transform="translate(422 154)">
+    <circle r="78" fill="#0c1522" stroke="#2b4058"/>
+    <circle r="57" fill="none" stroke="#344b64" stroke-dasharray="2 7"/>
+    <circle r="34" fill="none" stroke="#344b64"/>
+    <path d="M0-77A77 77 0 0 1 55-54L0 0Z" fill="#67e8f9" fill-opacity=".08" class="sweep"/>
+    <path d="M-62-32 0 0 55-34M0 0 38 53M0 0-48 50" fill="none" stroke="#67e8f9" stroke-opacity=".42" class="link"/>
+    <rect x="-10" y="-10" width="20" height="20" rx="5" fill="#12283a" stroke="#67e8f9" stroke-width="2"/>
+    <circle cx="-62" cy="-32" r="8" fill="#102331" stroke="#5eead4" stroke-width="2"/>
+    <circle cx="55" cy="-34" r="8" fill="#102331" stroke="#5eead4" stroke-width="2"/>
+    <circle cx="38" cy="53" r="8" fill="#102331" stroke="#5eead4" stroke-width="2"/>
+    <circle cx="-48" cy="50" r="8" fill="#201b36" stroke="#a78bfa" stroke-width="2" class="alert"/>
+    <circle r="3" fill="#67e8f9"/>
+  </g>
+  <text x="570" y="255" text-anchor="end" font-size="9" letter-spacing="1" fill="#64748b">ACTIVITY / ANOMALIES / ALERTS</text>
+</svg>

@@ -17,9 +17,16 @@
 
 <table>
   <tr>
-    <td width="33%"><img src="./assets/card-lab.svg?v=20261212" alt="Security Scanner SaaS — web security findings and reports" width="100%"/></td>
-    <td width="33%"><img src="./assets/card-network.svg?v=20261212" alt="Mr. Holmes — public-data correlation and OSINT" width="100%"/></td>
-    <td width="33%"><img src="./assets/card-catalog.svg?v=20261212" alt="FruitRecon AI — computer vision and voice nutrition facts" width="100%"/></td>
+    <td width="50%"><img src="./assets/card-network.svg?v=20261212" alt="Mr. Holmes — public-data correlation and OSINT" width="100%"/></td>
+    <td width="50%"><img src="./assets/card-lab.svg?v=20261212" alt="Security Scanner SaaS — web security findings and reports" width="100%"/></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/card-catalog.svg?v=20261212" alt="FruitRecon AI — computer vision and voice nutrition facts" width="100%"/></td>
+    <td width="50%"><img src="./assets/card-usb.svg?v=20261212" alt="OpenClaw USB Secure — device monitoring and access control" width="100%"/></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/card-activity.svg?v=20261212" alt="Device Activity Tracker — network anomaly detection and alerts" width="100%"/></td>
+    <td width="50%"><img src="./assets/card-bot.svg?v=20261212" alt="WBOT Baileys — modular WhatsApp bot with Claude API" width="100%"/></td>
   </tr>
 </table>
 

@@ -10,6 +10,9 @@ SHOWCASE_ASSETS = (
     "card-network.svg",
     "card-lab.svg",
     "card-catalog.svg",
+    "card-usb.svg",
+    "card-activity.svg",
+    "card-bot.svg",
     "capabilities.svg",
     "roadmap-2026.svg",
 )

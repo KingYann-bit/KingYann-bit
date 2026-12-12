@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" role="img" aria-label="OpenClaw USB Secure — USB monitoring, access control and event logging">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111b2b"/><stop offset="1" stop-color="#0b1220"/></linearGradient>
+    <style>
+      text{font-family:"SFMono-Regular",Consolas,monospace}
+      .trace{stroke-dasharray:4 7;animation:trace 1.8s linear infinite}
+      .pulse{animation:pulse 2.4s ease-in-out infinite}
+      .in{opacity:0;animation:in .65s ease-out forwards}
+      @keyframes trace{to{stroke-dashoffset:-22}}
+      @keyframes pulse{50%{opacity:.42}}
+      @keyframes in{to{opacity:1}}
+      @media(prefers-reduced-motion:reduce){.trace,.pulse,.in{animation:none;opacity:1}}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="598" height="278" rx="20" fill="url(#bg)" stroke="#2b3c55"/>
+  <path d="M24 24h18M24 24v18M576 24h-18M576 24v18" stroke="#5eead4" stroke-width="2"/>
+  <g class="in">
+    <text x="28" y="54" font-size="11" letter-spacing="1.5" fill="#5eead4">04 / CONTROL</text>
+    <text x="28" y="84" font-size="23" font-weight="700" fill="#f1f5f9">OpenClaw USB Secure</text>
+    <text x="28" y="106" font-size="12" fill="#94a3b8">Device monitoring, access control &amp; event logs</text>
+    <rect x="28" y="224" width="82" height="25" rx="12.5" fill="#122b27" stroke="#25584f"/>
+    <text x="47" y="241" font-size="10" fill="#99f6e4">PYTHON</text>
+  </g>
+  <g transform="translate(422 154)">
+    <path d="M-91 0h42M49 0h42M0-78v31M0 47v31" fill="none" stroke="#5eead4" stroke-opacity=".4" class="trace"/>
+    <rect x="-91" y="-18" width="44" height="36" rx="8" fill="#112a2a" stroke="#5eead4"/>
+    <path d="M-77-7v14m9-14v14m9-14v14m-18-7h18" stroke="#99f6e4" stroke-width="2" stroke-linecap="round"/>
+    <path d="M0-48 38-32v34c0 27-19 42-38 52C-19 44-38 29-38 2v-34z" fill="#10251f" stroke="#5eead4" stroke-width="2"/>
+    <path d="m-15 1 10 10 21-23" fill="none" stroke="#99f6e4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="48" y="-29" width="52" height="58" rx="8" fill="#101a2a" stroke="#39506a"/>
+    <circle cx="61" cy="-13" r="3" fill="#5eead4" class="pulse"/>
+    <path d="M70-13h19M58 0h31M58 13h22" stroke="#70829a" stroke-width="2" stroke-linecap="round"/>
+    <circle r="69" fill="none" stroke="#5eead4" stroke-opacity=".13" stroke-dasharray="2 8"/>
+  </g>
+  <text x="570" y="255" text-anchor="end" font-size="9" letter-spacing="1" fill="#64748b">MONITOR / AUTHORIZE / LOG</text>
+</svg>
