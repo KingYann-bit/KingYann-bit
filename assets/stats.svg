@@ -7,7 +7,7 @@
 <text x="470" y="36" font-size="13" font-weight="700" fill="#e6edf3">## top languages <tspan fill="#8b949e" font-weight="400">(by repo)</tspan></text>
 <text x="30" y="95" class="s" font-size="38" font-weight="800" fill="#22d3ee">5</text><text x="30" y="115" font-size="12" fill="#8b949e">public repos</text>
 <text x="230" y="95" class="s" font-size="38" font-weight="800" fill="#fbbf24">1</text><text x="230" y="115" font-size="12" fill="#8b949e">stars</text>
-<text x="30" y="167" class="s" font-size="38" font-weight="800" fill="#34d399">0</text><text x="30" y="187" font-size="12" fill="#8b949e">commits · 30 days</text>
+<text x="30" y="167" class="s" font-size="38" font-weight="800" fill="#34d399">1</text><text x="30" y="187" font-size="12" fill="#8b949e">commits · 30 days</text>
 <text x="230" y="167" class="s" font-size="38" font-weight="800" fill="#f87171">0</text><text x="230" y="187" font-size="12" fill="#8b949e">forks</text>
 <text x="470" y="68" font-size="12" fill="#e6edf3">HTML</text><text x="860" y="68" font-size="12" fill="#8b949e" text-anchor="end">40%</text>
 <rect x="470" y="74" width="390" height="7" rx="3.5" fill="#161b22"/><rect class="bar" style="animation-delay:0.0s" x="470" y="74" width="156" height="7" rx="3.5" fill="#22d3ee"/>
