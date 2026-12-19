@@ -83,7 +83,7 @@
 <details>
 <summary><b>⚙️ Live DevSecOps pipeline</b> (auto-updated)</summary>
 <br/>
-<img src="./assets/profile.svg?v=1797587409" alt="Live DevSecOps pipeline profile" width="100%"/>
+<img src="./assets/profile.svg?v=1797672280" alt="Live DevSecOps pipeline profile" width="100%"/>
 </details>
 
 <br/>
